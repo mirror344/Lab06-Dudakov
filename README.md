@@ -9,4 +9,4 @@
 
 
 ![Результат](img/result_Lab06_Dudakov.png)
-![Git]()
+![Git](img/git_Lab06_Dudakov.png)
